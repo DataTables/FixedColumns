@@ -1,6 +1,10 @@
 
 @use 'fixedColumns.dataTables.scss';
 
+:root {
+    --dtfc_background: var(--bs-table-bg);
+}
+
 div.dtfc-top-blocker,
 div.dtfc-top-blocker {
 	border-bottom: 0px solid #ddd !important;
