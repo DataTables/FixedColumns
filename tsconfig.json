@@ -17,9 +17,10 @@
     "files": [
         "src/dataTables.fixedColumns.ts",
         "src/integrations/fixedColumns.dataTables.ts",
+        "src/integrations/fixedColumns.bootstrap.ts",
         "src/integrations/fixedColumns.bootstrap4.ts",
         "src/integrations/fixedColumns.bootstrap5.ts",
-        "src/integrations/fixedColumns.bootstrap.ts",
+        "src/integrations/fixedColumns.bootstrap6.ts",
         "src/integrations/fixedColumns.bulma.ts",
         "src/integrations/fixedColumns.foundation.ts",
         "src/integrations/fixedColumns.jqueryui.ts",
